@@ -7,7 +7,7 @@ public class filework {
     public static void main(String[] args) {
         try {
             File myObj = new File("file1.txt"); // Create File object
-            if (myObj.createNewFile()) {           // Try to create the file
+            if (myObj.createNewFile()) { // Try to create the file
                 System.out.println("File created: " + myObj.getName());
             } else {
                 System.out.println("File already exists.");
@@ -25,6 +25,7 @@ public class filework {
             }
             System.out.println(myObj.getAbsolutePath());
             myreader.close();
+            inpobj.close();
         } catch (IOException e) {
             System.out.println("Error");
             e.printStackTrace();
