@@ -13,8 +13,10 @@ public class filestream {
             int value = 5;
             ArrayList<Integer> mylist = new ArrayList<Integer>();
             while (value != 0) {
+                System.out.print("Enter value : ");
                 value = Integer.parseInt(reader.readLine());
-                if (value!=0) mylist.add(value);
+                if (value != 0)
+                    mylist.add(value);
             }
             Collections.sort(mylist);
             for (int i : mylist) {
